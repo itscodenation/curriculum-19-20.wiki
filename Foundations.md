@@ -96,7 +96,7 @@
 
 |Resource|Description|
 |:-------|:-------|
-| [Jeopardy](https://docs.google.com/presentation/d/1R3-7fGxamtDVgjeS7oxjGUrwRMk6weSa6pEczrAJXY8/edit#slide=id.g1d0118cf2a_0_406) | A review of units 1-5|
+| [Jeopardy](https://docs.google.com/presentation/d/1ZbaeUFUT7RJKxo3hsQDMKq7o_cHA0lD8Y6UfdcX_a40/edit?usp=sharing) | A review of units 1-5|
 | [School Website Rebuild](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unitReview/topics/topic3) | Students will use their knowledge thus far to build their school's website.|
 | [Foundations Comprehensive Review](https://docs.google.com/presentation/d/1nmt2TUydnW8RBDlbXtWZ8IvXGNkvLoYJ6XptXshDn_o/edit?copiedFromTrash#slide=id.g2a0a195710_0_5), [Guided Notes](https://drive.google.com/open?id=1-KnaVp9mqT7e8Js3YIXa0ctCc8BZiufmjbzlOd4CdcA)| Find the guided notes to the Foundations Comprehensive review here|
 | [Foundations Review 2](https://docs.google.com/presentation/d/1fadeM8qogFHBPBLIF0Z8_9JOLCug_pEJ22ChM1bbKGs/edit#slide=id.g2a89c85d43_0_86)||
