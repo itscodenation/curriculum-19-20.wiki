@@ -13,7 +13,7 @@
 
 |Resource|Description|
 |:-------|:-------|
-| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d90054ed-924c-4b02-aedd-ecb1edfbcdaf)| Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.|
+| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d3248e71-6ff1-467d-9dfb-642286ea86d9)| Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.|
 
 ----
 
