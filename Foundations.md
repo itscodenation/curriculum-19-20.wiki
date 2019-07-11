@@ -22,7 +22,6 @@
 |Resource|Description|
 |:-------|:-------|
 | [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae) |This activity gives students a chance to practice filling in paragrah tags and then creates a fun story.|
-| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae) |This activity gives students a chance to practice filling in paragrah tags and then creates a fun story.|
 | [Unit 1 Catch-Up](https://docs.google.com/presentation/d/1HJVVGv44_uGyyAg5z2lF5CnhI9igUSv25qgwysqmlio/edit?usp=sharing) |Have a student starting late? need to catch them up? This is a great intro or review deck for Unit 1 HTML.|
 
 ----
