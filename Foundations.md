@@ -1,5 +1,5 @@
 ## Launch
-* [Foundations Course Reference Table](https://docs.google.com/document/d/1JAcMfRrQzeYnj2_LKmBFlvyu6KAQLpEw0RvQKkbopjk/preview) Students should use the reference table as a tool throughout the year.
+* [Intro to Web Development Course Reference Table](https://drive.google.com/file/d/1lngmSrSuCqdqmVoc6hnt7scvMohzHa9P/view?usp=sharing) Students should use the reference table as a tool throughout the year.
 
 ## Guided Notes and Homework
 
@@ -97,8 +97,8 @@
 |:-------|:-------|
 | [Jeopardy](https://docs.google.com/presentation/d/1ZbaeUFUT7RJKxo3hsQDMKq7o_cHA0lD8Y6UfdcX_a40/edit?usp=sharing) | A review of units 1-5|
 | [School Website Rebuild](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unitReview/topics/topic3) | Students will use their knowledge thus far to build their school's website.|
-| [Foundations Comprehensive Review](https://docs.google.com/presentation/d/1nmt2TUydnW8RBDlbXtWZ8IvXGNkvLoYJ6XptXshDn_o/edit?copiedFromTrash#slide=id.g2a0a195710_0_5), [Guided Notes](https://drive.google.com/open?id=1-KnaVp9mqT7e8Js3YIXa0ctCc8BZiufmjbzlOd4CdcA)| Find the guided notes to the Foundations Comprehensive review here|
-| [Foundations Review 2](https://docs.google.com/presentation/d/1fadeM8qogFHBPBLIF0Z8_9JOLCug_pEJ22ChM1bbKGs/edit#slide=id.g2a89c85d43_0_86)||
+| [Intro to Web Development Comprehensive Review](https://docs.google.com/presentation/d/1nmt2TUydnW8RBDlbXtWZ8IvXGNkvLoYJ6XptXshDn_o/edit?copiedFromTrash#slide=id.g2a0a195710_0_5), [Guided Notes](https://drive.google.com/open?id=1-KnaVp9mqT7e8Js3YIXa0ctCc8BZiufmjbzlOd4CdcA)| Find the guided notes to the Intro to Web Development Comprehensive review here|
+| [Intro to Web Development Review 2](https://docs.google.com/presentation/d/1fadeM8qogFHBPBLIF0Z8_9JOLCug_pEJ22ChM1bbKGs/edit#slide=id.g2a89c85d43_0_86)||
 | [Pet Shelter Review Project](https://docs.google.com/presentation/d/1dUFwzp5RapSLrUo5DDdrCY8F2PCWUVmCIDDjDLGrwgw/edit?usp=sharing) | This guided project allows students to review concepts from units 1-5.|
 
 ----
@@ -185,14 +185,14 @@
 
 |Resource|Description|
 |:-------|:-------|
-| [End of Year Foundations Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) | Paper review of all 2018 Foundations Curriculum concepts|
+| [End of Year Intro to Web Development Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) | Paper review of all 2018 Intro to Web Development Curriculum concepts|
 ----
 
 ## Non-internet Activities
 
 |Resource|Description|
 |:-------|:-------|
-|[End of Year Foundations Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) | Paper review of all 2018 Foundations Curriculum concepts|
+|[End of Year Intro to Web Development Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) | Paper review of all 2018 Intro to Web Development Curriculum concepts|
 |[Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) | A team-based debugging activity with several rounds and an answer key. |
 | [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) | Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.|
 ----
