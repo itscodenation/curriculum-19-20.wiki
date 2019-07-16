@@ -136,7 +136,7 @@
 |Resource|Description|
 |:-------|:-------|
 |  [Simple drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e) | Array is provided, students write the loops to display them to webpage (4 drills in increasing difficulty) |
-|  [Random Cell Colors - ](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9) | Loop in jQuery, random numbers, and setInterval|
+|  [Random Cell Colors](https://popcode.org/?snapshot=958ca87a-7726-4316-b0f7-178e8fff08f9) | Loop in jQuery, random numbers, and setInterval|
 |  [Color Changer Project](https://gist.github.com/Bijesse/2bd1a0e863835921e4baedd2ab4ff8ee) | A project that uses jQuery and an array to change the background color of a webpage.|
 |  [Array Exercises Using Qunit](https://popcode.org/?gist=113ed5522ad673d8db82b046c4bc7b52)||
 |  [Magic 8 Ball Project](https://drive.google.com/open?id=1JveoGg_qnK-4ikf9flg8As1irBhIqTtF_0vKj-IP4ns) | Coders will use arrays to create a Magic 8 ball app.|
