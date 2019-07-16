@@ -13,7 +13,7 @@
 
 |Resource|Description|
 |:-------|:-------|
-| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d3248e71-6ff1-467d-9dfb-642286ea86d9)| Volunteers can use this for the lesson 00.3 Teambuilding, splitting the class into 3 teams and having them answer questions from week 1.|
+| [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d3248e71-6ff1-467d-9dfb-642286ea86d9)| Volunteers can use this for the lesson 00.3 Team-building, splitting the class into 3 teams and having them answer questions from week 1.|
 
 ----
 
@@ -21,7 +21,7 @@
 
 |Resource|Description|
 |:-------|:-------|
-| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae) |This activity gives students a chance to practice filling in paragrah tags and then creates a fun story.|
+| [HTML Madlibs](https://popcode.org/?gist=d80474fba512f1125127ace3120834ae) |This activity gives students a chance to practice filling in paragraph tags and then creates a fun story.|
 | [Unit 1 Catch-Up](https://docs.google.com/presentation/d/1HJVVGv44_uGyyAg5z2lF5CnhI9igUSv25qgwysqmlio/edit?usp=sharing) |Have a student starting late? need to catch them up? This is a great intro or review deck for Unit 1 HTML.|
 
 ----
@@ -33,7 +33,7 @@
 | [Simpson CSS project for Extra Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5)| Students will use CSS to build a Facebook page for Simpsons characters.|
 | [Google Fonts](https://github.com/ScriptEdcurriculum/curriculum2016/blob/master/year1/units/unit2/google-fonts-activity.md) | This repository teaches students how to use add Google Fonts to their page.|
 | [CSS Poetry Activity](https://popcode.org/?gist=625332ea165a4d9fdf29f1e1cb638cd2)| Extension lesson to practice CSS Properties.|
-|[CSS Zen Garden:](https://www.csszengarden.com) |Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).|
+|[CSS Zen Garden:](https://www.csszengarden.com) |Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|
 |[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0)| This is an optional extension activity that can be used if students are not utilizing the Reference Table.|
 | [HTML and CSS review Kahoot!](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)||
 | [Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)| If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|
@@ -64,7 +64,7 @@
 |[Flexbox Defense](http://www.flexboxdefense.com/) | Write CSS code to move defense towers into place to attack against enemies!|
 |[Flexbox Zombies](https://geddski.teachable.com/p/flexbox-zombies) | A story course in which each section unravels part of the plot, gives you mastery over a new flexbox concept, and presents zombie survival challenges that force you to solidify your new skills like your life depends on it.|
 |[CSS Zen Garden](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit4/projects/project2) |This project asks the students to work in pairs to compete in the online design competition called CSS Zen Garden. Students will style HTML to make creative websites.|
-|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email) |This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|
+|[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email) |This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|
 |[Units 1-4 Review Kahoot](https://play.kahoot.it/#/k/97b29216-d134-496d-a9f9-dc8f1c48a385) | Play a fun review game at the end of Unit 4!|
 
 ----
@@ -76,8 +76,8 @@
 | [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0) |This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.|
 | [Interactive jQuery Reference Table](https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) |This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|
 | [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) |Students use jQuery to create their own online shop|
-|[Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58) |Students will add functunality to their previously designed Simpsons webpage.|
-|[Angry Birds Mini-jQuery Project](https://popcode.org/?gist=9733eb74379188b0a8ebf968f29337a9)| In this project, students will use only JQuery to manipulate the page.|
+|[Simpson jQuery project for Extra Practice](https://docs.google.com/presentation/d/1Sb_NK1P2NxphWXwc3glcTY0f6Ee0O_gOfnGBgcMvk9k/edit#slide=id.g193894fb05_0_58) |Students will add functionality to their previously designed Simpsons webpage.|
+|[Angry Birds Mini-jQuery Project](https://popcode.org/?gist=9733eb74379188b0a8ebf968f29337a9)| In this project, students will use only Jquery to manipulate the page.|
 |[jQuery Button Game w/ lesson slides](https://docs.google.com/presentation/d/1CqWPYkYURA_7NAHj_7Oy-02ipjZcGXGFuLaEBfth_2g/edit?usp=sharing) | Students will create a fun logic game. Students play a brain teaser game, then use jQuery to add new game components. |
 | [Streetfighter Ryu](https://popcode.org/?snapshot=8ce0f905-a3c9-4fbc-a7e8-77843e038557) | Students use jQuery event handlers to build a simple streetfighter game! Click [here](http://isvictorious.github.io/jquery-streetfighter/) for demo.|
 | [Mario Mini Jquery Review](https://popcode.org/?gist=7197dab2ba1b7d3e29d3b20fea8e87b7) | Students use jQuery to build a simple Mario game. Solution code is [Here](https://popcode.org/?gist=5de3dc4528f690c220c7ab30d1871fc9)|
@@ -215,7 +215,7 @@
 | For classes that use Chromebooks and can't access Developer Tools | use this [Javascript Console](https://repl.it/languages/javascript)|
 | [Women's History Month Slides](https://docs.google.com/presentation/d/1jUI2zm6j2BdAw0fy6a4GOwrIsS4vf5pyc-p-lieYj58/edit#slide=id.g52a726f460_0_0)||
 | [Student Commitment Slides]( https://docs.google.com/presentation/d/15wMJugdHI0ErqdFXxmtaKvRDAu_xtI3rCjIoY9DaulE/edit#slide=id.g1177132f21_0_0) | Are you having a slump and struggling to get students motivated and excited to come to class? These slides may help.|
-| [Psuedocode Review](https://docs.google.com/presentation/d/10Sg5hQ7f7NOav7qX7UphBPTmY_neW_rZF1xCa1DbyDA/edit#slide=id.g4b2df5abe8_1_53) Quick reteach of psuedocode | how to do it and why it's helpful!|
+| [Pseudocode Review](https://docs.google.com/presentation/d/10Sg5hQ7f7NOav7qX7UphBPTmY_neW_rZF1xCa1DbyDA/edit#slide=id.g4b2df5abe8_1_53) Quick reteach of pseudocode | how to do it and why it's helpful!|
 | [ Random Student Generator](https://studentpicker.herokuapp.com/index.html) | Use this tool to select a student at random to call on or have participate in class.|
 | [Field Trip (Pre and Post)](https://docs.google.com/presentation/d/1FboqRPul2SI5qQ9Yt6nwNmkpOz1LCPlXWK1Tw6bJ2xY/edit?usp=sharing) |Use these 10-15 minute activities before and after your field trip to make sure students are prepared for the trip and leave a good impression.|
 | [Field Trip Shark Tank Activity](https://docs.google.com/presentation/d/1Fb8VNED_kIR5PC5qnsMDDJp-VqxIIabrqhCxNFiBJe8/edit#slide=id.g44f806dbe7_0_119) | Need a fun activity for a Field Trip? Check out this activity based on the hit show, Shark Tank!|
