@@ -33,7 +33,7 @@
 | [Simpson CSS project for Extra Practice](https://docs.google.com/presentation/d/1qW1aBLYlE6iJeokh6R5_eqLr5i0pIzWJhKuZzMOkHHw/edit#slide=id.g12ee5b58a7_0_5)| Students will use CSS to build a Facebook page for Simpsons characters.|
 | [Google Fonts](https://github.com/ScriptEdcurriculum/curriculum2016/blob/master/year1/units/unit2/google-fonts-activity.md) | This repository teaches students how to use add Google Fonts to their page.|
 | [CSS Poetry Activity](https://popcode.org/?gist=625332ea165a4d9fdf29f1e1cb638cd2)| Extension lesson to practice CSS Properties.|
-| Check out these webpages, [CSS Zen Garden:](https://www.csszengarden.com) | all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).|
+|[CSS Zen Garden:](https://www.csszengarden.com) |Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Sumbit your own!](http://www.mezzoblue.com/zengarden/submit/).|
 |[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0)| This is an optional extension activity that can be used if students are not utilizing the Reference Table.|
 | [HTML and CSS review Kahoot!](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)||
 | [Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)| If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|
