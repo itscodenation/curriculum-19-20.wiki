@@ -142,9 +142,6 @@
 |  [Unit 9, Lesson 1: Arrays Practice](https://popcode.org/?snapshot=59c031a0-fac3-462b-b7f5-b9c631b5ca51) | Practice exercise to help with arrays|
 ----
 
-## Unit 10: Functions
-*
-
 |Resource|Description|
 |:-------|:-------|
 | [CodeCombat](https://codecombat.com/)| A fun game that introduces players to a lot of Javascript concepts, such as functions, variables, loops, conditionals, etc.|
