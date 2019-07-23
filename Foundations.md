@@ -161,7 +161,7 @@
 | [The Flying Bird](https://popcode.org/?gist=39b45639dec9f70c4f82c751bff6a82a) | The code here uses art from a popular mobile game. When the bird is clicked, the bird will flap its' wings. [Solution](https://popcode.org/?snapshot=d25b18a6-c138-4ae4-a7d3-8cab407cb3a6) |
 | [The Flying Bird 2](https://popcode.org/?gist=a6f4b9bfd0b42b494346ff15abb43ab6) | This takes Flying Bird to the next level. [Solution](https://popcode.org/?snapshot=c4be32bd-266f-455b-a1a8-38137807a82f)|
 | [setInterval Lesson](https://docs.google.com/presentation/d/1jWm8e4xggJsYvT_WWwmZa-nqSEJCvH63QGrmsy04h1s/edit#slide=id.gc63b2358e_0_0) | Coders will use setInterval to periodically execute functions|
-|[Introduction to Keydown](https://cdn.rawgit.com/jwang1919/a4336cab4f265193be02810734e9cfe9/raw/2718f499deb868f2443589648a8256ac3d7b78f5/index.html) This site lists several exercises and drills about the keydown event. It uses a combination of keydown and conditional statements to make a login page, a dog comparing site and an etch a sketch toy.|
+|[Introduction to Keydown](https://cdn.rawgit.com/jwang1919/a4336cab4f265193be02810734e9cfe9/raw/2718f499deb868f2443589648a8256ac3d7b78f5/index.html)| This site lists several exercises and drills about the keydown event. It uses a combination of keydown and conditional statements to make a login page, a dog comparing site and an etch a sketch toy.|
 
 ## For Loops
 
