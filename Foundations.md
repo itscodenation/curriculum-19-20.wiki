@@ -14,7 +14,7 @@
 |Resource|Description|
 |:-------|:-------|
 | [Tic, Tac, Toe and Mo'](https://popcode.org/?snapshot=d3248e71-6ff1-467d-9dfb-642286ea86d9)| Volunteers can use this for the lesson 00.3 Team-building, splitting the class into 3 teams and having them answer questions from week 1.|
-|[Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/)|We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.|
+|[Google Classroom Facebook App](https://itscodenation.github.io/google-classroom-facebook/)|We know remembering students' names can be tough, especially if you have a large class. This app uses the Google Classroom API to help you learn the names of the students in your classroom.- Written by Xavi Ramirez|
 
 ----
 
