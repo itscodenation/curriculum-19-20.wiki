@@ -1,4 +1,4 @@
-# Advanced Course Resources
+# Fellowship I Course Resources
 If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSeLpI-m6UKvIxk97F8R1iidFRaYXJ3dfcUuIjx2Pz0WMfO1SA/viewform) so it can be added to this year's Wiki.
 
 ## Launch
