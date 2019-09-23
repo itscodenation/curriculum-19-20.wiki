@@ -5,7 +5,7 @@ If you have created your own project, activity, or lesson, please feel free to s
 
 |Resource|Description|
 |:-------|:-------|
-|[Advanced Course Reference Table](https://docs.google.com/document/d/1SElvLDvtVOoYZJyR5XbCQJWbSTxyChDiQkz7n3c63Go/preview)|Students should use the reference table as a tool throughout the year.|
+|[Fellowship Course Reference Table](https://docs.google.com/document/d/1SElvLDvtVOoYZJyR5XbCQJWbSTxyChDiQkz7n3c63Go/preview)|Students should use the reference table as a tool throughout the year.|
 ----
 ## Unit 1: Review
 
