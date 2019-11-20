@@ -37,6 +37,7 @@
 |[CSS Zen Garden:](https://www.csszengarden.com) |Check out these webpages, all with the same HTML but stylized with CSS to be so different! Then [Submit your own!](http://www.mezzoblue.com/zengarden/submit/).|
 |[Reference Table Scavenger Hunt](https://docs.google.com/presentation/d/1PYuxRVknyClXZLpkNW2V6nS6KYrHIq08HSfyjretAO0/edit#slide=id.g3e6ac47381_1_0)| This is an optional extension activity that can be used if students are not utilizing the Reference Table.|
 | [HTML and CSS review Kahoot!](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)||
+| [Extended HTML and CSS review Kahoot!](https://create.kahoot.it/share/html-css-units-1-3-review/c846db3e-3381-42df-a92e-15bc0754ce7c)||
 | [Kahoot Unit 2](https://play.kahoot.it/#/k/0c61d6c8-eb01-4205-a59c-02e9e2528a45)| If you're done with the first few units, have some time and want a fun way to review, check out this fun Kahoot quiz.|
 | [YourFace! Profile Project](https://docs.google.com/presentation/d/19OC90S_VTyR1Gti2KuUvtY48Eks4dRI77szgrYfzmCo/edit#slide=id.g1b32623398_0_12) |In place of the Hire Me Project, students are tasked with creating a Facebook-like profile page. [Rubric](https://docs.google.com/document/d/16088dIRqyaS4kJY_EnQpcvm3jS4TzLfUAnpTYCic3RA/edit#heading=h.1113jr0992b) / [Sample Project](https://popcode.org/?snapshot=205dacda-de8e-4afe-849a-54851e17616c)|
 
