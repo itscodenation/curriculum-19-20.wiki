@@ -1,4 +1,4 @@
-# Welcome to the ScriptEd 19-20 Curriculum Wiki!
+# Welcome to the Code Nation 19-20 Curriculum Wiki!
 
 The purpose of this Wiki is to allow volunteers who create additional resources to share them with the entire ScriptEd community.
 
