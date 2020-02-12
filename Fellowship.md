@@ -1,11 +1,11 @@
 # Fellowship I Course Resources
-If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form](https://docs.google.com/forms/d/e/1FAIpQLSeLpI-m6UKvIxk97F8R1iidFRaYXJ3dfcUuIjx2Pz0WMfO1SA/viewform) so it can be added to this year's Wiki.
+If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form (https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
 
 ## Launch
 
 |Resource|Description|
 |:-------|:-------|
-|[Fellowship Course Reference Table](https://docs.google.com/document/d/1SElvLDvtVOoYZJyR5XbCQJWbSTxyChDiQkz7n3c63Go/preview)|Students should use the reference table as a tool throughout the year.|
+|[Fellowship Course Reference Table](https://drive.google.com/open?id=1-EBT6UFUb2tX_NQGRf6XnQYJ_DEQJnnvgKCS0MU5DzQ)|Students should use the reference table as a tool throughout the year.|
 ----
 ## Unit 1: Pig Latinizer
 
