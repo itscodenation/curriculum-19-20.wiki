@@ -117,6 +117,7 @@
 | [Inputs Calculator](https://popcode.org/?snapshot=536e4de9-3604-4af4-ba4f-2996c6eec42a) | Practice input.val() and operators while creating this basic calculator.|
 | [Mad Libs Variable Practice](https://popcode.org/?snapshot=28d2655a-cb0c-4cfe-93b1-8219328f4f11) | This Popcode activity allows students to practice assigning values to variables.|
 |[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0). |If your students struggled with the Unit 7.4 lesson (on retrieving and using a user's input) check out this review lesson|
+|||
 
 ----
 
