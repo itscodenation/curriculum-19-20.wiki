@@ -1,5 +1,6 @@
 # Fellowship I Course Resources
-If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form] (https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
+If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the
+[feedback form](https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
 
 ## Launch
 
