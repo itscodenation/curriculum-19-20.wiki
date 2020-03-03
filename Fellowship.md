@@ -1,5 +1,5 @@
 # Fellowship I Course Resources
-If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form (https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
+If you have created your own project, activity, or lesson, please feel free to share it on the volunteer Slack channel and submit it via the [feedback form] (https://docs.google.com/forms/d/e/1FAIpQLSfiZv1Y0U4Fr5k2iFVWRIVg2x7Su-r1hLoH0qb5RCMlNsxUjQ/viewform) so it can be added to this year's Wiki.
 
 ## Launch
 
@@ -47,6 +47,9 @@ If you have created your own project, activity, or lesson, please feel free to s
 |[Array and Loop Simple Drills](https://popcode.org/?snapshot=4ea146ac-3ef1-4f18-bada-75aec0f5e84e)| |
 |[Color Changer Project](https://popcode.org/?snapshot=56b32233-6764-4864-af98-d7de38fa1284) | In this project, students loop through an array to display random colors.|
 |[Foundations Shopping Cart Lesson](https://docs.google.com/presentation/d/1_I5c2qelCRsds4Lxc6qgVI07gUqo-4KOUBPB8LrdZHg/edit#slide=id.g3e7229ea16_2_0) |  In this project, coders will use forEach loops to iterate over arrays in order to create live shopping carts.|
+|[Complete a Calculator](https://glitch.com/~calculator-practice)|Completing, creating, and calling functions Independent Practice [Solution](https://glitch.com/~calculator-practice-solution)|
+|[Variable Function Practice](https://glitch.com/~variable-function-practice)|Turn parts of the page different colors Guided Practice. Includes topics like: Variables, Functions, Parameters and Scope [Solution](https://glitch.com/~variable-function-practice-solution)|
+|[Balloon Popping Game](https://glitch.com/~balloon-practice)|Variables and Function Practice for use during a guided practice or independent practice [solution code](https://glitch.com/~balloon-practice)|
 ----
 
 ## Unit 4: Iteration and Data Structures: Playlist
