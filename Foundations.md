@@ -74,6 +74,7 @@
 
 |Resource|Description|
 |:-------|:-------|
+| [Out of this World Click Handler Practice](https://popcode.org/?gist=bfea696f21875e296a84119c3e3bd334) |In this activity, students use the solar system to practice event handlers, .text, and .css.|
 | [jQuery Whack-A-Mole](https://popcode.org/?snapshot=9851a89e-12ee-43a6-86dd-07d8dfb7d0d0) |This activity asks the students use .hide() and .show() to create an interactive whack-a-mole game.|
 | [Interactive jQuery Reference Table](https://popcode.org/?gist=ad90bdd7a31ba4c0c84c1bec0320a95b) |This interactive reference table demonstrates jQuery concepts and is a great way for beginners to see the reference table in action.|
 | [jQuery Shopping Page exercise](https://docs.google.com/presentation/d/1MvGB-zKLNpacOVwlU1URWbS6K_6buSvUW1__e_0Floc/edit#slide=id.g12ee5b58a7_0_5) |Students use jQuery to create their own online shop|
