@@ -110,8 +110,6 @@
 |:-------|:-------|
 | [Kim and Kayne MadLibs](https://popcode.org/?snapshot=40707ed7-69ac-4ccd-a960-0a58eca02ade) | Lots of jQuery. Uses variables to store parts of speech|
 | [jQuery Chat App](https://docs.google.com/presentation/d/18FW4QA7NVAMQOajZZY3HTKWc_uxRyzHpUIAseL50mvg/edit#slide=id.g14ecb9111c_1_0) | Students will review jQuery, .val(), and create a chat app.|
-| [Input, values and events](https://popcode.org/?gist=784f790aa8c5c269cd23fa030b44c61c) | more advanced do-now with step-by-step in code|
-| [Simple working examples of input, values and events](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf)||
 | [Carlton Packing List](https://popcode.org/?snapshot=2fe48482-4574-400e-9645-0ac7cecf88af) | Use jQuery, Variables, String Concatenation, and .val() to help Carlton build a packing list.|
 | [Calculate the Area Activity](https://popcode.org/?snapshot=254c362b-3701-439c-846e-1415e7547287) | In this activity, students will use variables and operators to calculate the area of different shapes.|
 | [Inputs Calculator](https://popcode.org/?snapshot=536e4de9-3604-4af4-ba4f-2996c6eec42a) | Practice input.val() and operators while creating this basic calculator.|
