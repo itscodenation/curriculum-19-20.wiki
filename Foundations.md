@@ -67,7 +67,7 @@
 |[CSS Zen Garden](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit4/projects/project2) |This project asks the students to work in pairs to compete in the online design competition called CSS Zen Garden. Students will style HTML to make creative websites.|
 |[Animated Flexbox Playground](https://codepen.io/osublake/full/dMLQJr?utm_source=frontendfocus&utm_medium=email) |This playground gives students the opportunity to practice using different Flexbox properties. Have students try the different property and value combinations in this [Popcode environment](https://popcode.org/?snapshot=eeb04353-e94d-4ed7-9c00-946f1cfed4fc).|
 |[Unit 5 Review](https://docs.google.com/presentation/d/1KuRGR7iuyBTES-82Ylp2pQdpPT-DvKqBvWK0SXiGuqU/edit#slide=id.g5cc2c63adc_0_249)|Here's a great review lesson that focuses on Flexbox and the Box model but allows students to practice everything they've learned unitl this point.|
-
+|[Raging Kittens CSS Project](https://popcode.org/?gist=dee6ca1f925758c82d40ecc533a0046b)|A friend has a new rock band called the Raging Kittens! They've started a website, but it looks pretty plain. Use your CSS skills to make this site look cooler!|
 ----
 
 ## Unit 6: jQuery
@@ -88,7 +88,7 @@
 | [Simple jQuery Review](https://popcode.org/?gist=841514bbb3b01cf8901cfa839fdb5dbf) | A simple Popcode activity to review jQuery|
 | [Pizzeria Project](https://docs.google.com/presentation/d/1_G7KbZGlX1JZkxnYAt7kKJLHMb2EqStCLn2ctrrsE7c/edit#slide=id.g24adb3ed94_0_1) | Using your knowledge of jQuery, you will create an interactive website for a pizzeria.|
 | [Disappearing Ghost Project](https://docs.google.com/presentation/d/16Qh7E3GnZGYGCHHVXsrPcZOy1bOHEhZrwXFS-Stjn6Y/edit#slide=id.g1b32623398_0_0) | Using your knowledge of jQuery, you will create an interactive website for the Snapchat ghost.|
-
+|[Profile Creator](https://popcode.org/?gist=619a212a1ac0ffecb41d1a31333b3300)| Use your JQuery knowledge to make  this profile preview screen work. You'll need to utilize inputs, variables, and event handlers|
 ----
 
 
