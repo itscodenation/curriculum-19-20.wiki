@@ -116,6 +116,7 @@
 | [Mad Libs Variable Practice](https://popcode.org/?snapshot=28d2655a-cb0c-4cfe-93b1-8219328f4f11) | This Popcode activity allows students to practice assigning values to variables.|
 |[.val() Review](https://docs.google.com/presentation/d/17gFaCw6jeNCilowu0NyooliHZmIL6Dku8mMs-mQLoD8/edit#slide=id.g7d1c9313df_0_0). |If your students struggled with the Unit 7.4 lesson (on retrieving and using a user's input) check out this review lesson|
 |[Input Drills](https://megknoll.github.io/codenation19/input-drills/)|- 5 mini assignments that get progressively harder as you go through. Meant to be a repetitive review (so students start with #1 and see how far they can get by end of class|
+|[Variables and Operators Practice](https://popcode.org/?gist=6007b0026ce0a1a7bae64e148f4e9d09)|Buld an awesome treasure hunting game using your knowledge of variables and operators! Get the high score by clicking on all of the treasures and none of the bombs!|
 
 ----
 
