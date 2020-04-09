@@ -194,7 +194,7 @@
 |[End of Year Intro to Web Development Review](https://docs.google.com/document/d/1B0FTdj-js3qGm3lDWIHMBsu0nhdkV6RT-j79Ycs6XCU/edit) | Paper review of all 2018 Intro to Web Development Curriculum concepts|
 |[Coding Race Activity](https://docs.google.com/document/d/1OAFZ5bHCTOdDEfPaigZgAlOgh43fwMUOpjY3p6tj5Z8/edit) | A team-based debugging activity with several rounds and an answer key. |
 | [Vocabulary Posters](https://docs.google.com/presentation/d/1FHC1TpdMaST1Hl8PMpfumRjsu81tduXCK6ukWrTONNo/edit#slide=id.gd8530fa80_2_5) | Great resource to build vocabulary fluency. Print and hang in the classroom or use for flash cards/games. Useful for English Language Learners or visual learners.|
-|[Tech & Society Writing Prompts(https://docs.google.com/document/d/12LI8rWUpS_XMb0sZuLvCmKHRmuHUSPyhiE6vtesU7bs/edit?usp=sharing)| Tech & Society writing prompts, specifically for students who cannot do much coding practice at home and/or have limited access.|
+|[Tech & Society Writing Prompts](https://docs.google.com/document/d/12LI8rWUpS_XMb0sZuLvCmKHRmuHUSPyhiE6vtesU7bs/edit?usp=sharing)| Tech & Society writing prompts, specifically for students who cannot do much coding practice at home and/or have limited access.|
 ----
 
 ## Games
