@@ -131,6 +131,8 @@
 |[Password Guesser](https://github.com/ScriptEdcurriculum/curriculum2016/tree/master/year1/units/unit9/projects/project1) | This project has the students combine their knowledge of variables, strings, and conditionals with previously learned skills to create a word guessing game.|
 | [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) | Create an interactive webpage using different conditional statements.|
 | [JavaScript Review (units 5-7) Jeopardy Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3)||
+|  [Love Languages Project](https://popcode.org/?snapshot=de235716-45d0-43eb-9209-28a41066f06e) | Use your knowledge of CSS and JavaScript to build a project on the Love Languages. |
+
 
 ----
 
