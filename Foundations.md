@@ -132,6 +132,8 @@
 | [Vending Machine Project](https://docs.google.com/presentation/d/1N0r4FY5V_f8-tNTtJRKbQBG05O4g8QfmdVtZHEoTCPY/edit?usp=sharing) | Create an interactive webpage using different conditional statements.|
 | [JavaScript Review (units 5-7) Jeopardy Game](https://jeopardylabs.com/play/not-jeopardy-jeopardy-javascript-review-3)||
 |  [Love Languages Project](https://popcode.org/?snapshot=de235716-45d0-43eb-9209-28a41066f06e) | Use your knowledge of CSS and JavaScript to build a project on the Love Languages. |
+|  [Cookie Clicker Game](https://popcode.org/?snapshot=7b4eaf93-ea0b-406c-8081-03b978b277c1) | Use this cookie clicker game for some practice with event handling and conditionals. |
+
 
 
 ----
