@@ -229,4 +229,5 @@
 | [Commenting](https://docs.google.com/presentation/d/1s7hDP4IZSXYTwa2vAKLHgzXgZW0gDpCPHp6JK3nqczo/edit?usp=sharing) | In this project the students are asked to read and create comments meaningfully for HTML, CSS and JavaScript.|
 | [Bloom's Taxonomy Question Prompts](https://education.illinoisstate.edu/downloads/casei/5-02-Revised%20Blooms.pdf)|These question prompts help you script out CFUs at a variety of difficulty levels so that you can ask targeted questions to specific students or encourage higher ordered thinking among all your students!|
 | [Algorithms](https://docs.google.com/presentation/d/1e6-VRFrFIvtS12gBb86giq5UEnMfYKfhwyCukWNtK0Q/edit?ts=58745e9b#slide=id.g1a6addcc80_0_13) |Use Scratch to practice creating an algorithm.|
+| [Celebrating Cultural Heritage](https://sites.google.com/sfusd.edu/csplc/resources/cultural-heritage) |Resources around Hispanic, Native American, Black, Women, and LGBTQ folx in tech.|
 ----
