@@ -1,4 +1,4 @@
-# Welcome to the Code Nation 20-21 Curriculum Wiki!
+# Welcome to the Code Nation 19-20 Curriculum Wiki!
 
 This Wiki is designed to provide supplemental materials to support Code Nation's curriculum.
 ### How To Use
